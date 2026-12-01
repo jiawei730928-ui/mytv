@@ -1,17 +1,8 @@
 {
   "sites": [
     {
-      "key": "baidu_short",
-      "name": "🎭百度短劇",
-      "type": 3,
-      "api": "./百度短劇.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "taiyi",
-      "name": "太乙影視",
+      "name": "🧪太乙影視｜待測",
       "type": 3,
       "api": "./太乙影視.py",
       "searchable": 1,
@@ -20,38 +11,29 @@
     },
     {
       "key": "libvio",
-      "name": "Libvio影視",
+      "name": "🧪Libvio影視｜待測",
       "type": 3,
-      "api": "./Libvio影視.py",
+      "api": "./[影]LIBVIO_同站多域備援_成人風險隔離.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "hongguo",
-      "name": "🍅紅果短劇",
+      "name": "🧪🍅紅果短劇｜待測",
       "type": 3,
-      "api": "./紅果短劇.py",
+      "api": "./红果短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "hema",
-      "name": "🦛河馬短劇",
+      "name": "🧪🦛河馬短劇｜待測",
       "type": 3,
-      "api": "./河馬短劇.py",
+      "api": "./[短]河马短剧.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hot_radar_test",
-      "name": "🧭熱門雷達｜待測",
-      "type": 3,
-      "api": "./熱門雷達.py",
-      "searchable": 0,
-      "quickSearch": 0,
       "filterable": 1
     },
     {
@@ -293,25 +275,7 @@
       "key": "kanju19_test",
       "name": "🧪🤖看劇AI19｜待測",
       "type": 3,
-      "api": "./看劇AI19.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "feitu_test",
-      "name": "🧪🐇飛兔｜國漫·短劇｜待測",
-      "type": 3,
-      "api": "./飛兔影視.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "duanju_lite_test",
-      "name": "🧪🎭短劇聚合Lite｜待測",
-      "type": 3,
-      "api": "./短劇聚合Lite.py",
+      "api": "./[影]看剧AI19.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -371,55 +335,10 @@
       "filterable": 1
     },
     {
-      "key": "qimao_test",
-      "name": "🧪🐱七貓｜短劇·漫劇｜待測",
-      "type": 3,
-      "api": "./七貓.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "duanju99_custom",
-      "name": "🧪🎬99短劇網｜待測",
-      "type": 3,
-      "api": "./99短劇網.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hongguo_official_test",
-      "name": "🧪🍅正版紅果短劇｜待測",
-      "type": 3,
-      "api": "./2正版红果短剧20261001.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_001",
-      "name": "🧪275听书",
-      "type": 3,
-      "api": "./275听书.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_002",
-      "name": "🧪30剧集网",
-      "type": 3,
-      "api": "./30剧集网.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "pack138_003",
       "name": "🧪55影院",
       "type": 3,
-      "api": "./55影院.py",
+      "api": "./[影]55影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -428,16 +347,7 @@
       "key": "pack138_004",
       "name": "🧪6080影视",
       "type": 3,
-      "api": "./6080影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_005",
-      "name": "🧪6080新视觉",
-      "type": 3,
-      "api": "./6080新视觉.py",
+      "api": "./[影]6080影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -446,16 +356,7 @@
       "key": "pack138_006",
       "name": "🧪66大片网",
       "type": 3,
-      "api": "./66大片网.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_007",
-      "name": "🧪808影院",
-      "type": 3,
-      "api": "./808影院.py",
+      "api": "./[影]66大片网.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -470,55 +371,10 @@
       "filterable": 1
     },
     {
-      "key": "pack138_009",
-      "name": "🧪ASMR吧",
-      "type": 3,
-      "api": "./ASMR吧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "pack138_010",
       "name": "🧪CNFLIX",
       "type": 3,
-      "api": "./CNFLIX.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_011",
-      "name": "🧪DJ呦呦",
-      "type": 3,
-      "api": "./DJ呦呦.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_012",
-      "name": "🧪FoFo影院",
-      "type": 3,
-      "api": "./FoFo影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_013",
-      "name": "🧪ik4k影院",
-      "type": 3,
-      "api": "./ik4k影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_014",
-      "name": "🧪LIBVIO",
-      "type": 3,
-      "api": "./LIBVIO.py",
+      "api": "./[影]CNFLIX.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -527,7 +383,7 @@
       "key": "pack138_015",
       "name": "🧪MiFun动漫",
       "type": 3,
-      "api": "./MiFun动漫.py",
+      "api": "./[漫]MiFun动漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -536,16 +392,7 @@
       "key": "pack138_016",
       "name": "🧪pomo",
       "type": 3,
-      "api": "./pomo.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_017",
-      "name": "🧪vidhub",
-      "type": 3,
-      "api": "./vidhub.py",
+      "api": "./[影]pomo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -554,7 +401,7 @@
       "key": "pack138_018",
       "name": "🧪VS影院",
       "type": 3,
-      "api": "./VS影院.py",
+      "api": "./[影]VS影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -563,7 +410,7 @@
       "key": "pack138_019",
       "name": "🧪ZIP0影视",
       "type": 3,
-      "api": "./ZIP0影视.py",
+      "api": "./[影]ZIP0影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -572,25 +419,7 @@
       "key": "pack138_020",
       "name": "🧪一起影视",
       "type": 3,
-      "api": "./一起影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_021",
-      "name": "🧪七味",
-      "type": 3,
-      "api": "./七味.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_022",
-      "name": "🧪云朵视频",
-      "type": 3,
-      "api": "./云朵视频.py",
+      "api": "./[影]一起影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -599,7 +428,7 @@
       "key": "pack138_023",
       "name": "🧪仙腾影院",
       "type": 3,
-      "api": "./仙腾影院.py",
+      "api": "./[影]仙腾影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -608,16 +437,7 @@
       "key": "pack138_024",
       "name": "🧪低端影视",
       "type": 3,
-      "api": "./低端影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_025",
-      "name": "🧪兄弟影视",
-      "type": 3,
-      "api": "./兄弟影视.py",
+      "api": "./[影]低端影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -626,7 +446,7 @@
       "key": "pack138_026",
       "name": "🧪兔岛影院",
       "type": 3,
-      "api": "./兔岛影院.py",
+      "api": "./[影]兔岛影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -641,19 +461,10 @@
       "filterable": 1
     },
     {
-      "key": "pack138_028",
-      "name": "🧪八度影院",
-      "type": 3,
-      "api": "./八度影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "pack138_029",
       "name": "🧪八戒影视",
       "type": 3,
-      "api": "./八戒影视.py",
+      "api": "./[影]八戒影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -662,16 +473,7 @@
       "key": "pack138_030",
       "name": "🧪共和国动漫",
       "type": 3,
-      "api": "./共和国动漫.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_031",
-      "name": "🧪共青春",
-      "type": 3,
-      "api": "./共青春.py",
+      "api": "./[漫]共和国动漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -680,7 +482,7 @@
       "key": "pack138_032",
       "name": "🧪农民影视",
       "type": 3,
-      "api": "./农民影视.py",
+      "api": "./[影]农民影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -689,25 +491,7 @@
       "key": "pack138_033",
       "name": "🧪初见影视",
       "type": 3,
-      "api": "./初见影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_034",
-      "name": "🧪刷不停短剧",
-      "type": 3,
-      "api": "./刷不停短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_035",
-      "name": "🧪剧OK",
-      "type": 3,
-      "api": "./剧OK.py",
+      "api": "./[影]初见影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -725,7 +509,7 @@
       "key": "pack138_037",
       "name": "🧪动漫巴士",
       "type": 3,
-      "api": "./动漫巴士.py",
+      "api": "./[漫]动漫巴士.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -734,34 +518,7 @@
       "key": "pack138_038",
       "name": "🧪努努影院",
       "type": 3,
-      "api": "./努努影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_039",
-      "name": "🧪千千音乐",
-      "type": 3,
-      "api": "./千千音乐.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_040",
-      "name": "🧪华谊影视",
-      "type": 3,
-      "api": "./华谊影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_041",
-      "name": "🧪厂长影视",
-      "type": 3,
-      "api": "./厂长影视.py",
+      "api": "./[影]努努影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -770,79 +527,7 @@
       "key": "pack138_042",
       "name": "🧪厂长资源",
       "type": 3,
-      "api": "./厂长资源.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_043",
-      "name": "🧪君念影院",
-      "type": 3,
-      "api": "./君念影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_044",
-      "name": "🧪咕噜咕噜",
-      "type": 3,
-      "api": "./咕噜咕噜.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_045",
-      "name": "🧪咖啡直播",
-      "type": 3,
-      "api": "./咖啡直播.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_046",
-      "name": "🧪咸鱼影视",
-      "type": 3,
-      "api": "./咸鱼影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_047",
-      "name": "🧪哔哩直播",
-      "type": 3,
-      "api": "./哔哩直播.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_048",
-      "name": "🧪喜福短剧",
-      "type": 3,
-      "api": "./喜福短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_049",
-      "name": "🧪嘀嗒影视",
-      "type": 3,
-      "api": "./嘀嗒影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_050",
-      "name": "🧪在线短剧",
-      "type": 3,
-      "api": "./在线短剧.py",
+      "api": "./[影]厂长资源.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -851,7 +536,7 @@
       "key": "pack138_051",
       "name": "🧪夏日影院",
       "type": 3,
-      "api": "./夏日影院.py",
+      "api": "./[影]夏日影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -860,7 +545,7 @@
       "key": "pack138_052",
       "name": "🧪多多影视",
       "type": 3,
-      "api": "./多多影视.py",
+      "api": "./[影]多多影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -869,7 +554,7 @@
       "key": "pack138_053",
       "name": "🧪多瑙影院",
       "type": 3,
-      "api": "./多瑙影院.py",
+      "api": "./[影]多瑙影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -878,7 +563,7 @@
       "key": "pack138_054",
       "name": "🧪大白鲨影院",
       "type": 3,
-      "api": "./大白鲨影院.py",
+      "api": "./[影]大白鲨影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -887,16 +572,7 @@
       "key": "pack138_055",
       "name": "🧪大象短剧",
       "type": 3,
-      "api": "./大象短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_056",
-      "name": "🧪大马猴",
-      "type": 3,
-      "api": "./大马猴.py",
+      "api": "./[影]大象短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -914,16 +590,7 @@
       "key": "pack138_058",
       "name": "🧪奇点影视",
       "type": 3,
-      "api": "./奇点影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_059",
-      "name": "🧪好剧屋",
-      "type": 3,
-      "api": "./好剧屋.py",
+      "api": "./[影]奇点影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -932,7 +599,7 @@
       "key": "pack138_060",
       "name": "🧪威视TV",
       "type": 3,
-      "api": "./威视TV.py",
+      "api": "./[影]威视TV.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -941,7 +608,7 @@
       "key": "pack138_061",
       "name": "🧪山水影视",
       "type": 3,
-      "api": "./山水影视.py",
+      "api": "./[影]山水影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -950,7 +617,7 @@
       "key": "pack138_062",
       "name": "🧪开心影院",
       "type": 3,
-      "api": "./开心影院.py",
+      "api": "./[影]开心影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -959,7 +626,7 @@
       "key": "pack138_063",
       "name": "🧪开心短剧",
       "type": 3,
-      "api": "./开心短剧.py",
+      "api": "./[短]开心短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -968,43 +635,7 @@
       "key": "pack138_064",
       "name": "🧪开端影视",
       "type": 3,
-      "api": "./开端影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_065",
-      "name": "🧪影子音乐",
-      "type": 3,
-      "api": "./影子音乐.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_066",
-      "name": "🧪悟圣短剧",
-      "type": 3,
-      "api": "./悟圣短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_067",
-      "name": "🧪悟空影视",
-      "type": 3,
-      "api": "./悟空影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_068",
-      "name": "🧪悦听吧",
-      "type": 3,
-      "api": "./悦听吧.py",
+      "api": "./[影]开端影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1013,43 +644,7 @@
       "key": "pack138_069",
       "name": "🧪手机影院",
       "type": 3,
-      "api": "./手机影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_070",
-      "name": "🧪搜剧AI",
-      "type": 3,
-      "api": "./搜剧AI.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_071",
-      "name": "🧪无极电影)",
-      "type": 3,
-      "api": "./无极电影).py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_072",
-      "name": "🧪易听书网",
-      "type": 3,
-      "api": "./易听书网.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_073",
-      "name": "🧪星梦Asmr",
-      "type": 3,
-      "api": "./星梦Asmr.py",
+      "api": "./[影]手机影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1058,16 +653,7 @@
       "key": "pack138_074",
       "name": "🧪星芽短剧",
       "type": 3,
-      "api": "./星芽短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_075",
-      "name": "🧪星辰影院",
-      "type": 3,
-      "api": "./星辰影院.py",
+      "api": "./[短]星芽短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1076,7 +662,7 @@
       "key": "pack138_076",
       "name": "🧪映刻短剧",
       "type": 3,
-      "api": "./映刻短剧.py",
+      "api": "./[短]映刻短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1094,43 +680,7 @@
       "key": "pack138_078",
       "name": "🧪果果短剧",
       "type": 3,
-      "api": "./果果短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_079",
-      "name": "🧪枝枝影视",
-      "type": 3,
-      "api": "./枝枝影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_080",
-      "name": "🧪枫叶4K",
-      "type": 3,
-      "api": "./枫叶4K.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_081",
-      "name": "🧪枫叶影院",
-      "type": 3,
-      "api": "./枫叶影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_082",
-      "name": "🧪枫叶音乐",
-      "type": 3,
-      "api": "./枫叶音乐.py",
+      "api": "./[短]果果短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1139,25 +689,7 @@
       "key": "pack138_083",
       "name": "🧪樱之空动漫",
       "type": 3,
-      "api": "./樱之空动漫.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_084",
-      "name": "🧪橘汁视频",
-      "type": 3,
-      "api": "./橘汁视频.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_085",
-      "name": "🧪毒舌影视",
-      "type": 3,
-      "api": "./毒舌影视.py",
+      "api": "./[漫]樱之空动漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1166,25 +698,7 @@
       "key": "pack138_086",
       "name": "🧪毒舌短剧",
       "type": 3,
-      "api": "./毒舌短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_087",
-      "name": "🧪河马剧场",
-      "type": 3,
-      "api": "./河马剧场.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_088",
-      "name": "🧪泡泡影院",
-      "type": 3,
-      "api": "./泡泡影院.py",
+      "api": "./[短]毒舌短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1193,7 +707,7 @@
       "key": "pack138_089",
       "name": "🧪泥视频",
       "type": 3,
-      "api": "./泥视频.py",
+      "api": "./[影]泥视频.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1202,16 +716,7 @@
       "key": "pack138_090",
       "name": "🧪热播APP",
       "type": 3,
-      "api": "./热播APP.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_091",
-      "name": "🧪熊猫直播",
-      "type": 3,
-      "api": "./熊猫直播.py",
+      "api": "./[影]热播APP.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1220,7 +725,7 @@
       "key": "pack138_092",
       "name": "🧪爱看机器人",
       "type": 3,
-      "api": "./爱看机器人.py",
+      "api": "./[影]爱看机器人.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1229,16 +734,7 @@
       "key": "pack138_093",
       "name": "🧪独播库",
       "type": 3,
-      "api": "./独播库.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_094",
-      "name": "🧪瓜子APP",
-      "type": 3,
-      "api": "./瓜子APP.py",
+      "api": "./[影]独播库.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1253,64 +749,10 @@
       "filterable": 1
     },
     {
-      "key": "pack138_096",
-      "name": "🧪白洋影院",
-      "type": 3,
-      "api": "./白洋影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_097",
-      "name": "🧪百花影院",
-      "type": 3,
-      "api": "./百花影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_098",
-      "name": "🧪看剧AI",
-      "type": 3,
-      "api": "./看剧AI.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "pack138_099",
       "name": "🧪看戏影视",
       "type": 3,
-      "api": "./看戏影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_100",
-      "name": "🧪真狼影视",
-      "type": 3,
-      "api": "./真狼影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_101",
-      "name": "🧪短剧大全",
-      "type": 3,
-      "api": "./短剧大全.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_102",
-      "name": "🧪短剧巴士",
-      "type": 3,
-      "api": "./短剧巴士.py",
+      "api": "./[影]看戏影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1319,7 +761,7 @@
       "key": "pack138_103",
       "name": "🧪石榴短剧",
       "type": 3,
-      "api": "./石榴短剧.py",
+      "api": "./[短]石榴短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1328,16 +770,7 @@
       "key": "pack138_104",
       "name": "🧪第七影院",
       "type": 3,
-      "api": "./第七影院.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_105",
-      "name": "🧪第九短剧",
-      "type": 3,
-      "api": "./第九短剧.py",
+      "api": "./[影]第七影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1346,52 +779,7 @@
       "key": "pack138_106",
       "name": "🧪红豆短剧",
       "type": 3,
-      "api": "./红豆短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_107",
-      "name": "🧪网飞TV",
-      "type": 3,
-      "api": "./网飞TV.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_108",
-      "name": "🧪网飞猫",
-      "type": 3,
-      "api": "./网飞猫.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_109",
-      "name": "🧪美剧天堂",
-      "type": 3,
-      "api": "./美剧天堂.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_110",
-      "name": "🧪聚合直播",
-      "type": 3,
-      "api": "./聚合直播.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_111",
-      "name": "🧪芭蕉剧场",
-      "type": 3,
-      "api": "./芭蕉剧场.py",
+      "api": "./[短]红豆短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1400,7 +788,7 @@
       "key": "pack138_112",
       "name": "🧪茶杯狐",
       "type": 3,
-      "api": "./茶杯狐.py",
+      "api": "./[影]茶杯狐.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1409,7 +797,7 @@
       "key": "pack138_113",
       "name": "🧪草莓影视",
       "type": 3,
-      "api": "./草莓影视.py",
+      "api": "./[影]草莓影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1418,34 +806,7 @@
       "key": "pack138_114",
       "name": "🧪蚕驰短剧",
       "type": 3,
-      "api": "./蚕驰短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_115",
-      "name": "🧪蝶卡影视",
-      "type": 3,
-      "api": "./蝶卡影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_116",
-      "name": "🧪袋鼠影视",
-      "type": 3,
-      "api": "./袋鼠影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_117",
-      "name": "🧪观风影视",
-      "type": 3,
-      "api": "./观风影视.py",
+      "api": "./[短]蚕驰短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1454,7 +815,7 @@
       "key": "pack138_118",
       "name": "🧪视觉影院",
       "type": 3,
-      "api": "./视觉影院.py",
+      "api": "./[影]视觉影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1463,7 +824,7 @@
       "key": "pack138_119",
       "name": "🧪豆花影视",
       "type": 3,
-      "api": "./豆花影视.py",
+      "api": "./[影]豆花影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1472,7 +833,7 @@
       "key": "pack138_120",
       "name": "🧪追光影视",
       "type": 3,
-      "api": "./追光影视.py",
+      "api": "./[影]追光影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1481,7 +842,7 @@
       "key": "pack138_121",
       "name": "🧪追剧达人",
       "type": 3,
-      "api": "./追剧达人.py",
+      "api": "./[影]追剧达人.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1490,16 +851,7 @@
       "key": "pack138_122",
       "name": "🧪追影",
       "type": 3,
-      "api": "./追影.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_123",
-      "name": "🧪酷我音乐",
-      "type": 3,
-      "api": "./酷我音乐.py",
+      "api": "./[影]追影.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1508,7 +860,7 @@
       "key": "pack138_124",
       "name": "🧪采集聚合",
       "type": 3,
-      "api": "./采集聚合.py",
+      "api": "./[影]采集聚合.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1517,16 +869,7 @@
       "key": "pack138_125",
       "name": "🧪金牌APP",
       "type": 3,
-      "api": "./金牌APP.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_126",
-      "name": "🧪青牛影视",
-      "type": 3,
-      "api": "./青牛影视.py",
+      "api": "./[影]金牌APP.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1535,7 +878,7 @@
       "key": "pack138_127",
       "name": "🧪青空次元",
       "type": 3,
-      "api": "./青空次元.py",
+      "api": "./[漫]青空次元.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1544,7 +887,7 @@
       "key": "pack138_128",
       "name": "🧪青蛙影视",
       "type": 3,
-      "api": "./青蛙影视.py",
+      "api": "./[影]青蛙影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1553,25 +896,7 @@
       "key": "pack138_129",
       "name": "🧪韩小圈",
       "type": 3,
-      "api": "./韩小圈.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_130",
-      "name": "🧪音乐聚合",
-      "type": 3,
-      "api": "./音乐聚合.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_131",
-      "name": "🧪飞牛影视",
-      "type": 3,
-      "api": "./飞牛影视.py",
+      "api": "./[影]韩小圈.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1580,34 +905,7 @@
       "key": "pack138_132",
       "name": "🧪饭搭子影视",
       "type": 3,
-      "api": "./饭搭子影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_133",
-      "name": "🧪骚火影视",
-      "type": 3,
-      "api": "./骚火影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_134",
-      "name": "🧪高清点播",
-      "type": 3,
-      "api": "./高清点播.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "pack138_135",
-      "name": "🧪魔法影视",
-      "type": 3,
-      "api": "./魔法影视.py",
+      "api": "./[影]饭搭子影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1616,7 +914,7 @@
       "key": "pack138_136",
       "name": "🧪麒麟影视",
       "type": 3,
-      "api": "./麒麟影视.py",
+      "api": "./[影]麒麟影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1625,7 +923,7 @@
       "key": "pack138_137",
       "name": "🧪麦田影院",
       "type": 3,
-      "api": "./麦田影院.py",
+      "api": "./[影]麦田影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1634,37 +932,1225 @@
       "key": "pack138_138",
       "name": "🧪黑猫动漫",
       "type": 3,
-      "api": "./黑猫动漫.py",
+      "api": "./[漫]黑猫动漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "zhenguo_jian_test",
-      "name": "🧪🍎真果•鑒｜待測",
+      "key": "candidate_20261201_89991eaeebe9",
+      "name": "🧪4KVM｜待測",
       "type": 3,
-      "api": "./真果•鑒.py",
+      "api": "./4KVM.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-  "key": "yingtan4k_test",
-  "name": "🧪影探4K｜待測",
-  "type": 3,
-  "api": "./影探4K.py",
-  "searchable": 1,
-  "quickSearch": 1,
-  "filterable": 1
-},
+      "key": "candidate_20261201_3f8896bf0945",
+      "name": "🧪51短剧｜待測",
+      "type": 3,
+      "api": "./51短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
     {
-  "key": "ysdjhj_test",
-  "name": "🧪影視短劇合輯｜待測",
-  "type": 3,
-  "api": "./影視短劇合輯.py",
-  "searchable": 1,
-  "quickSearch": 1,
-  "filterable": 1
-}
+      "key": "candidate_20261201_5b3538f2149e",
+      "name": "🧪57短剧｜待測",
+      "type": 3,
+      "api": "./57短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_d7aa6c0169ff",
+      "name": "🧪58同城｜待測",
+      "type": 3,
+      "api": "./58同城.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_29d10abb3ff0",
+      "name": "🧪66在线｜待測",
+      "type": 3,
+      "api": "./66在线.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c9f35239abe3",
+      "name": "🧪88影视(秒播)｜待測",
+      "type": 3,
+      "api": "./88影视(秒播).py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ef69802cf778",
+      "name": "🧪91成人短剧｜待測",
+      "type": 3,
+      "api": "./91成人短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_a13b174b427b",
+      "name": "🧪92523影视｜待測",
+      "type": 3,
+      "api": "./92523影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0e9013b79ce5",
+      "name": "🧪93合1｜待測",
+      "type": 3,
+      "api": "./93合1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_deed5292094b",
+      "name": "🧪AnyShort 短劇｜待測",
+      "type": 3,
+      "api": "./AnyShort 短劇.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c31fd3b19d4d",
+      "name": "🧪Javday｜待測",
+      "type": 3,
+      "api": "./Javday.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_098ac878a85b",
+      "name": "🧪Pomo4K｜待測",
+      "type": 3,
+      "api": "./Pomo4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c714e3bd978b",
+      "name": "🧪TVB云播代理版@easy｜待測",
+      "type": 3,
+      "api": "./TVB云播代理版@easy.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_a0a8e2f1d8e3",
+      "name": "🧪UB｜待測",
+      "type": 3,
+      "api": "./UB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_254e28944b8d",
+      "name": "🧪VIP兔｜待測",
+      "type": 3,
+      "api": "./VIP兔.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cbe1f3db59b8",
+      "name": "🧪VPorn｜待測",
+      "type": 3,
+      "api": "./VPorn.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b6f5ea072870",
+      "name": "🧪XChina｜待測",
+      "type": 3,
+      "api": "./XChina.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c944d28db673",
+      "name": "🧪[影]1234影视｜待測",
+      "type": 3,
+      "api": "./[影]1234影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ef21e75af905",
+      "name": "🧪[影]37电影网｜待測",
+      "type": 3,
+      "api": "./[影]37电影网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_3f3a411927a5",
+      "name": "🧪[影]555影视｜待測",
+      "type": 3,
+      "api": "./[影]555影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ab4e5eace1d1",
+      "name": "🧪[影]一起刷｜待測",
+      "type": 3,
+      "api": "./[影]一起刷.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_e72fc9284073",
+      "name": "🧪[影]免扫｜待測",
+      "type": 3,
+      "api": "./[影]免扫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cadc30fc0567",
+      "name": "🧪[影]咕噜｜待測",
+      "type": 3,
+      "api": "./[影]咕噜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_f3edcd76e280",
+      "name": "🧪[影]嗷呜｜待測",
+      "type": 3,
+      "api": "./[影]嗷呜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_a28d5aeaa50a",
+      "name": "🧪[影]小鸡暴走｜待測",
+      "type": 3,
+      "api": "./[影]小鸡暴走.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_2c439be1801c",
+      "name": "🧪[影]抖音｜待測",
+      "type": 3,
+      "api": "./[影]抖音.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_f90878e4ee72",
+      "name": "🧪[影]无极电影｜待測",
+      "type": 3,
+      "api": "./[影]无极电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_be2136e2898e",
+      "name": "🧪[影]欣欣影视｜待測",
+      "type": 3,
+      "api": "./[影]欣欣影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cac591bd379a",
+      "name": "🧪[影]特狗影视｜待測",
+      "type": 3,
+      "api": "./[影]特狗影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_15db79ef8791",
+      "name": "🧪[影]瓜子｜待測",
+      "type": 3,
+      "api": "./[影]瓜子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_8b1d49f2f334",
+      "name": "🧪[影]电影猎手｜待測",
+      "type": 3,
+      "api": "./[影]电影猎手.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_7510dd92b98e",
+      "name": "🧪[影]苹果视频｜待測",
+      "type": 3,
+      "api": "./[影]苹果视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_914d909dbdfd",
+      "name": "🧪[影]速搜｜待測",
+      "type": 3,
+      "api": "./[影]速搜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0c1893e86f48",
+      "name": "🧪[影]韩剧巴士｜待測",
+      "type": 3,
+      "api": "./[影]韩剧巴士.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_950960d9ee19",
+      "name": "🧪[影]飞快TV｜待測",
+      "type": 3,
+      "api": "./[影]飞快TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_93d356d4518e",
+      "name": "🧪[影]饭团影视｜待測",
+      "type": 3,
+      "api": "./[影]饭团影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_7f466d0eb797",
+      "name": "🧪[影]鱼塘社｜待測",
+      "type": 3,
+      "api": "./[影]鱼塘社.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b73250fe1114",
+      "name": "🧪[漫]哈密瓜｜待測",
+      "type": 3,
+      "api": "./[漫]哈密瓜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_80e45b30e266",
+      "name": "🧪[瑟]618｜待測",
+      "type": 3,
+      "api": "./[瑟]618.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cd39be4a85b2",
+      "name": "🧪[瑟]VPorn｜待測",
+      "type": 3,
+      "api": "./[瑟]VPorn.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_02feab7f1815",
+      "name": "🧪[瑟]YouTube｜待測",
+      "type": 3,
+      "api": "./[瑟]YouTube.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0c9c2780cc9f",
+      "name": "🧪[瑟]mjv011｜待測",
+      "type": 3,
+      "api": "./[瑟]mjv011.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_12d55e6332c6",
+      "name": "🧪[瑟]居屋短剧｜待測",
+      "type": 3,
+      "api": "./[瑟]居屋短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c72a9f3fd015",
+      "name": "🧪[瑟]怦然心动｜待測",
+      "type": 3,
+      "api": "./[瑟]怦然心动.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_62c04a2c8ee6",
+      "name": "🧪[瑟]神秘电影｜待測",
+      "type": 3,
+      "api": "./[瑟]神秘电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5a032322f316",
+      "name": "🧪[瑟]花都影院｜待測",
+      "type": 3,
+      "api": "./[瑟]花都影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_227cf92fd81d",
+      "name": "🧪[瑟]韩三伦理｜待測",
+      "type": 3,
+      "api": "./[瑟]韩三伦理.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_53c59c802b7d",
+      "name": "🧪[瑟]黄豆短剧｜待測",
+      "type": 3,
+      "api": "./[瑟]黄豆短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_51b263888849",
+      "name": "🧪[短]55短剧｜待測",
+      "type": 3,
+      "api": "./[短]55短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_39a573bc04ce",
+      "name": "🧪[短]全能短剧｜待測",
+      "type": 3,
+      "api": "./[短]全能短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_86801cdebd26",
+      "name": "🧪[短]樱桃短剧｜待測",
+      "type": 3,
+      "api": "./[短]樱桃短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_78d953cc8bbc",
+      "name": "🧪[短]牛牛短剧｜待測",
+      "type": 3,
+      "api": "./[短]牛牛短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9afde3515010",
+      "name": "🧪[短]番茄短剧｜待測",
+      "type": 3,
+      "api": "./[短]番茄短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_1083aef02ff4",
+      "name": "🧪[短]红豆｜待測",
+      "type": 3,
+      "api": "./[短]红豆.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ec1e8b9d8b85",
+      "name": "🧪_囧次元｜待測",
+      "type": 3,
+      "api": "./_囧次元.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b58ea7122712",
+      "name": "🧪avjoy｜待測",
+      "type": 3,
+      "api": "./avjoy.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_bdacf13d476e",
+      "name": "🧪gaokaomoni｜待測",
+      "type": 3,
+      "api": "./gaokaomoni.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0cb884d82252",
+      "name": "🧪getav｜待測",
+      "type": 3,
+      "api": "./getav.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_44454327740b",
+      "name": "🧪gogogo｜待測",
+      "type": 3,
+      "api": "./gogogo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ecd915a28375",
+      "name": "🧪ko4｜待測",
+      "type": 3,
+      "api": "./ko4.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6c05b5c2c838",
+      "name": "🧪missav免翻全分类版｜待測",
+      "type": 3,
+      "api": "./missav免翻全分类版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6dfce99db234",
+      "name": "🧪movie｜待測",
+      "type": 3,
+      "api": "./movie.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_680340ae4ae7",
+      "name": "🧪pinporn续播流｜待測",
+      "type": 3,
+      "api": "./pinporn续播流.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_975187e2e605",
+      "name": "🧪xb6v｜待測",
+      "type": 3,
+      "api": "./xb6v.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_db1f5811851e",
+      "name": "🧪xn69｜待測",
+      "type": 3,
+      "api": "./xn69.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_eb00593080ec",
+      "name": "🧪一直看｜待測",
+      "type": 3,
+      "api": "./一直看.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_939f433eed5f",
+      "name": "🧪七貓短劇VIP二破解｜待測",
+      "type": 3,
+      "api": "./七貓短劇VIP二破解.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_7c9807ca0352",
+      "name": "🧪丰之玲解析_剧OK｜待測",
+      "type": 3,
+      "api": "./丰之玲解析_剧OK.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_d1bd3c001350",
+      "name": "🧪云花朵朵｜待測",
+      "type": 3,
+      "api": "./云花朵朵.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cfbe96e6e168",
+      "name": "🧪全聚合短剧｜待測",
+      "type": 3,
+      "api": "./全聚合短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_fa90639a4e88",
+      "name": "🧪剧迷｜待測",
+      "type": 3,
+      "api": "./剧迷.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0dbcc22b4ee4",
+      "name": "🧪午夜影视｜待測",
+      "type": 3,
+      "api": "./午夜影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5eea3086c525",
+      "name": "🧪南瓜影院｜待測",
+      "type": 3,
+      "api": "./南瓜影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_60eb6796d4ec",
+      "name": "🧪即看｜待測",
+      "type": 3,
+      "api": "./即看.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_a89c1897bab0",
+      "name": "🧪原创辣妹｜待測",
+      "type": 3,
+      "api": "./原创辣妹.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_1c6b0fd055d7",
+      "name": "🧪可可影视｜待測",
+      "type": 3,
+      "api": "./可可影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5acf799c27c3",
+      "name": "🧪周六影库｜待測",
+      "type": 3,
+      "api": "./周六影库.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b680f8b8ec4e",
+      "name": "🧪太二影视｜待測",
+      "type": 3,
+      "api": "./太二影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_36f8e8b7afb9",
+      "name": "🧪奈飞｜待測",
+      "type": 3,
+      "api": "./奈飞.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5ed9c06e8860",
+      "name": "🧪好剧影视｜待測",
+      "type": 3,
+      "api": "./好剧影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9c58fd9b4b2a",
+      "name": "🧪好看短剧｜待測",
+      "type": 3,
+      "api": "./好看短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_fd7b615f16b0",
+      "name": "🧪小处女｜待測",
+      "type": 3,
+      "api": "./小处女.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_cb2e0e4de4d3",
+      "name": "🧪小霸王｜待測",
+      "type": 3,
+      "api": "./小霸王.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6cdf25e9b48e",
+      "name": "🧪少女破处｜待測",
+      "type": 3,
+      "api": "./少女破处.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b62fde550190",
+      "name": "🧪布布4K｜待測",
+      "type": 3,
+      "api": "./布布4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5415c68e4ce8",
+      "name": "🧪影库｜待測",
+      "type": 3,
+      "api": "./影库.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_2ba7d601a9b6",
+      "name": "🧪影探｜待測",
+      "type": 3,
+      "api": "./影探.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_e9803fe4d2d3",
+      "name": "🧪悟空影院｜待測",
+      "type": 3,
+      "api": "./悟空影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_8652f7d8fef2",
+      "name": "🧪成人卡通_資料夾分類版｜待測",
+      "type": 3,
+      "api": "./成人卡通_資料夾分類版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_d2b60f9f7179",
+      "name": "🧪手鸡助手🔞TG群：@tvshare23｜待測",
+      "type": 3,
+      "api": "./手鸡助手🔞TG群：@tvshare23.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9ab46758dee1",
+      "name": "🧪映像星球｜待測",
+      "type": 3,
+      "api": "./映像星球.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_4d7517158eee",
+      "name": "🧪暗黑蜜桃🔞｜待測",
+      "type": 3,
+      "api": "./暗黑蜜桃🔞.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_700fa210e46a",
+      "name": "🧪有料｜待測",
+      "type": 3,
+      "api": "./有料.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_86afeb291e30",
+      "name": "🧪柳州丈母 ｜待測",
+      "type": 3,
+      "api": "./柳州丈母 .py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_fa522db51ee4",
+      "name": "🧪樱花动漫-修正版｜待測",
+      "type": 3,
+      "api": "./樱花动漫-修正版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ca065d8024e6",
+      "name": "🧪橘汁4K｜待測",
+      "type": 3,
+      "api": "./橘汁4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9e5a73991c08",
+      "name": "🧪歪比巴卜｜待測",
+      "type": 3,
+      "api": "./歪比巴卜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9f4652abe5c1",
+      "name": "🧪浮生影院｜待測",
+      "type": 3,
+      "api": "./浮生影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_ec04e8b8a6cd",
+      "name": "🧪深夜电影｜待測",
+      "type": 3,
+      "api": "./深夜电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_e3cab0c1aded",
+      "name": "🧪深夜短剧｜待測",
+      "type": 3,
+      "api": "./深夜短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_8e9406d3f09c",
+      "name": "🧪熊猫秒播｜待測",
+      "type": 3,
+      "api": "./熊猫秒播.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6efefad2ca84",
+      "name": "🧪片吧｜待測",
+      "type": 3,
+      "api": "./片吧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_e28e54661838",
+      "name": "🧪牛牛短剧｜待測",
+      "type": 3,
+      "api": "./牛牛短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6b62d137adc7",
+      "name": "🧪玉女百科｜待測",
+      "type": 3,
+      "api": "./玉女百科.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c0d5d99fedb3",
+      "name": "🧪玩物社区｜待測",
+      "type": 3,
+      "api": "./玩物社区.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_b0f146638494",
+      "name": "🧪玩物社区_T3v1.5｜待測",
+      "type": 3,
+      "api": "./玩物社区_T3v1.5.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_5273298b2e7a",
+      "name": "🧪电影人生｜待測",
+      "type": 3,
+      "api": "./电影人生.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_52c08d856e4e",
+      "name": "🧪皮克网｜待測",
+      "type": 3,
+      "api": "./皮克网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_a1750e291f9d",
+      "name": "🧪皮皮影视[影视]｜待測",
+      "type": 3,
+      "api": "./皮皮影视[影视].py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_06bd106fbfff",
+      "name": "🧪看客｜待測",
+      "type": 3,
+      "api": "./看客.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_da79db204fe7",
+      "name": "🧪真果鉴｜待測",
+      "type": 3,
+      "api": "./真果鉴.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_64f89c0d5a3f",
+      "name": "🧪短剧网站｜待測",
+      "type": 3,
+      "api": "./短剧网站.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_8948c484dce8",
+      "name": "🧪禁果短剧｜待測",
+      "type": 3,
+      "api": "./禁果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_083b7d0f0c91",
+      "name": "🧪移动4k｜待測",
+      "type": 3,
+      "api": "./移动4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_2f88456b856c",
+      "name": "🧪稀饭动漫｜待測",
+      "type": 3,
+      "api": "./稀饭动漫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_41cc7a24bb83",
+      "name": "🧪精仙阁修复版｜待測",
+      "type": 3,
+      "api": "./精仙阁修复版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_78a880cfe7c8",
+      "name": "🧪糖豆｜待測",
+      "type": 3,
+      "api": "./糖豆.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9a0950147c9e",
+      "name": "🧪糯米短剧(2)｜待測",
+      "type": 3,
+      "api": "./糯米短剧(2).py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6fb7dc4b2f16",
+      "name": "🧪红果｜待測",
+      "type": 3,
+      "api": "./红果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_2ec72084062d",
+      "name": "🧪红果果｜待測",
+      "type": 3,
+      "api": "./红果果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_1902c3118fab",
+      "name": "🧪绅士影视｜待測",
+      "type": 3,
+      "api": "./绅士影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_0e329079c8fc",
+      "name": "🧪花街影院｜待測",
+      "type": 3,
+      "api": "./花街影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_56fc89c953b3",
+      "name": "🧪蜜桃视频｜待測",
+      "type": 3,
+      "api": "./蜜桃视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_2c819b473336",
+      "name": "🧪蝴蝶影院｜待測",
+      "type": 3,
+      "api": "./蝴蝶影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_3fc1ddddba7b",
+      "name": "🧪西瓜影视｜待測",
+      "type": 3,
+      "api": "./西瓜影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_9679b8c26ad5",
+      "name": "🧪西饭短剧｜待測",
+      "type": 3,
+      "api": "./西饭短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_e0fb604b7d87",
+      "name": "🧪路漫漫｜待測",
+      "type": 3,
+      "api": "./路漫漫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c7972df0e49d",
+      "name": "🧪达达兔｜待測",
+      "type": 3,
+      "api": "./达达兔.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_7ca249041605",
+      "name": "🧪采集聚合成人TG群：@tvshare23｜待測",
+      "type": 3,
+      "api": "./采集聚合成人TG群：@tvshare23.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_fc53e044a9ce",
+      "name": "🧪野果短剧｜待測",
+      "type": 3,
+      "api": "./野果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6c59792c8f0f",
+      "name": "🧪金牌影视｜待測",
+      "type": 3,
+      "api": "./金牌影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_33410fdcdfa8",
+      "name": "🧪雪糕TV｜待測",
+      "type": 3,
+      "api": "./雪糕TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_037d6b34b083",
+      "name": "🧪黄果剧场｜待測",
+      "type": 3,
+      "api": "./黄果剧场.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_c8ea777bf84a",
+      "name": "🧪黄豆短剧｜待測",
+      "type": 3,
+      "api": "./黄豆短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "candidate_20261201_6e08ffaad79c",
+      "name": "🧪🎬xb6v電影｜待測",
+      "type": 3,
+      "api": "./🎬xb6v電影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
   ]
 }
