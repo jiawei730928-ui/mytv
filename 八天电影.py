@@ -189,6 +189,14 @@ class Spider(Spider):
         return {"list": videos}
 
     def categoryContent(self, tid, pg, filter, extend):
+        # WebHTV/CatVod 相容：extend 可能為 dict、JSON 字串或其他型態
+        if isinstance(extend, str):
+            try:
+                extend = json.loads(extend) if extend.strip() else {}
+            except Exception:
+                extend = {}
+        elif not isinstance(extend, dict):
+            extend = {}
         videos = []
         try:
             if isinstance(extend, str) and extend:
@@ -465,7 +473,7 @@ class Spider(Spider):
         return any(url.lower().endswith(fmt) for fmt in ['.m3u8', '.mp4', '.flv', '.ts'])
 
     def manualVideoCheck(self):
-        pass
+        return False
 
     def localProxy(self, params):
         return None

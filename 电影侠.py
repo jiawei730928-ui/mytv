@@ -10,6 +10,7 @@ import threading
 import unicodedata
 import urllib.parse
 import requests
+import tempfile
 
 sys.path.append('..')
 try:
@@ -24,8 +25,9 @@ except ImportError:
 
 _CAT_CACHE = {}
 _SESS = None
-_CAT_FILE = '/sdcard/Download/电影侠_cat.json'
-_SPLIT_FILE = '/sdcard/Download/电影侠_split.json'
+_CACHE_DIR = tempfile.gettempdir()
+_CAT_FILE = os.path.join(_CACHE_DIR, '电影侠_cat.json')
+_SPLIT_FILE = os.path.join(_CACHE_DIR, '电影侠_split.json')
 _SPLIT_CACHE = None
 _SPLIT_BUILDING = False
 _VC = 'https://vcache.mjrlin.cn'
@@ -345,47 +347,78 @@ class Spider(Spider):
         vod['vod_play_url'] = '$$$'.join(pu)
         return {'list': [vod]}
 
-    def searchContent(self, key, quick, pg='1'):
-        if not self._token or time.time() - self._token_t > 300:
-            h = self._get(self.host + '/')
-            m = re.search(r'name="t"[^>]*value="([^"]+)"', h or '')
-            self._token = m.group(1) if m else ''
-            self._token_t = time.time()
-        if not self._token:
-            return {'list': []}
-        url = '%s/search?k=%s&t=%s' % (self.host, urllib.parse.quote(key, safe=''), urllib.parse.quote(self._token, safe=''))
-        if str(pg) != '1':
-            url += '&page=%s' % pg
-        html = self._get(url)
+    def _search_token_from_home(self, html):
+        # Avoid depending on the order of name/value attributes.
+        for m in re.finditer(r'<input\b[^>]*>', html or '', re.I):
+            tag = m.group(0)
+            attrs = dict((k.lower(), v) for k, v in re.findall(
+                r'([\w:-]+)\s*=\s*[\"\']([^\"\']*)[\"\']', tag))
+            if attrs.get('name') == 't':
+                return attrs.get('value', '')
+        return ''
+
+    def _search_items(self, html):
         videos, seen = [], set()
-        if html:
-            for m in re.finditer(r'<a[^>]*href="(/detail/(\d+)\.html)"[^>]*class="search-result-item"[^>]*>(.*?)</a>', html, re.S):
-                vid, inner = m.group(2), m.group(3)
-                if vid in seen:
-                    continue
-                title = ''
-                for attr in ('title', 'alt'):
-                    tm = re.search(r'%s="([^"]+)"' % attr, inner)
-                    if tm:
-                        c = self._clean(tm.group(1))
-                        if c and not self._is_wm(c):
-                            title = c
-                            break
-                if not title:
-                    for t in re.findall(r'class="[^"]*search-result-item-title[^"]*"[^>]*>(.*?)</div>', inner, re.S):
-                        c = self._clean(t)
-                        if c and not self._is_wm(c):
-                            title = c
-                            break
-                fb = re.search(r'class="search-result-item-footer"[^>]*>(.*?)</div>', inner, re.S)
-                pic = ''
-                for im in re.findall(r'data-original="([^"]+\.(?:jpg|png|webp|jpeg)[^"]*)"', inner):
-                    pic = self._pic(im)
-                    if pic:
+        # Match anchors regardless of attribute order; retain original item-class
+        # filter so unrelated navigation links cannot become fake movie results.
+        for a in re.finditer(r'<a\b([^>]*)>(.*?)</a>', html or '', re.S | re.I):
+            attrs, inner = a.group(1), a.group(2)
+            hm = re.search(r'\bhref\s*=\s*[\"\'](/detail/(\d+)\.html)[\"\']', attrs, re.I)
+            if not hm or not re.search(r'search-result-item', attrs):
+                continue
+            vid = hm.group(2)
+            if vid in seen:
+                continue
+            title = ''
+            # Search-card title normally appears as a child attribute or node.
+            for attr in ('title', 'alt'):
+                tm = re.search(r'\b%s\s*=\s*[\"\']([^\"\']+)[\"\']' % attr, inner, re.I)
+                if tm:
+                    c = self._clean(tm.group(1))
+                    if c and not self._is_wm(c):
+                        title = c
                         break
-                if title and pic:
-                    seen.add(vid)
-                    videos.append({'vod_id': vid, 'vod_name': title, 'vod_pic': pic, 'vod_remarks': self._clean(fb.group(1)) if fb else ''})
+            if not title:
+                tm = re.search(r'class\s*=\s*[\"\'][^\"\']*search-result-item-title[^\"\']*[\"\'][^>]*>(.*?)</(?:div|span|p)>', inner, re.S | re.I)
+                if tm:
+                    c = self._clean(tm.group(1))
+                    if c and not self._is_wm(c):
+                        title = c
+            if not title:
+                continue
+            fb = re.search(r'class\s*=\s*[\"\']search-result-item-footer[\"\'][^>]*>(.*?)</div>', inner, re.S | re.I)
+            pic = ''
+            for im in re.findall(r'data-original\s*=\s*[\"\']([^\"\']+\.(?:jpg|png|webp|jpeg)[^\"\']*)[\"\']', inner, re.I):
+                pic = self._pic(im)
+                if pic:
+                    break
+            # Do not discard an otherwise valid search result if CDN images
+            # disappear; searching originals is more important than thumbnails.
+            seen.add(vid)
+            videos.append({'vod_id': vid, 'vod_name': title, 'vod_pic': pic,
+                           'vod_remarks': self._clean(fb.group(1)) if fb else ''})
+        return videos
+
+    def searchContent(self, key, quick, pg='1'):
+        key = str(key or '').strip()
+        if not key:
+            return {'list': []}
+        now = time.time()
+        if not self._token or now - self._token_t > 300:
+            h = self._get(self.host + '/')
+            if h:  # A failed home fetch must not erase the last known token.
+                self._token = self._search_token_from_home(h)
+            self._token_t = now
+        params = {'k': key}
+        if self._token:
+            params['t'] = self._token
+        if str(pg) != '1':
+            params['page'] = str(pg)
+        url = self.host + '/search?' + urllib.parse.urlencode(params)
+        html = self._get(url)
+        videos = self._search_items(html)
+        # A missing token used to force a guaranteed empty result locally.
+        # Now try the endpoint once; server may still reject tokenless access.
         return {'list': videos}
 
     def playerContent(self, flag, id, vipFlags=None):

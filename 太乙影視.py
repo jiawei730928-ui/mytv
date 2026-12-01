@@ -377,6 +377,14 @@ class Spider(Spider):
 
     # ========== 分类列表 — 三层fallback ==========
     def categoryContent(self, tid, pg, filter, extend):
+        # WebHTV/CatVod 相容：extend 可能為 dict、JSON 字串或其他型態
+        if isinstance(extend, str):
+            try:
+                extend = json.loads(extend) if extend.strip() else {}
+            except Exception:
+                extend = {}
+        elif not isinstance(extend, dict):
+            extend = {}
         try:
             ext_key = json.dumps(extend or {}, ensure_ascii=False, sort_keys=True)
         except Exception:
@@ -566,6 +574,7 @@ class Spider(Spider):
 
     # ========== 搜索 ==========
     def searchContent(self, key, quick, pg="1"):
+        pg = str(pg or "1")
         if self._detect_api():
             url = self.api_base + "?ac=videolist&wd=" + quote(key) + "&pg=" + pg + "&pagesize=24"
             data = self._fetch_json(url, timeout=30)

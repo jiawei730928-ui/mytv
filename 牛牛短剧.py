@@ -1,0 +1,328 @@
+# coding = utf-8
+# !/usr/bin/python
+
+"""
+
+作者 丢丢喵推荐 🚓 内容均从互联网收集而来 仅供交流学习使用 版权归原创者所有 如侵犯了您的权益 请通知作者 将及时删除侵权内容
+                    ====================Diudiumiao====================
+
+"""
+
+from Crypto.Util.Padding import unpad
+from Crypto.Util.Padding import pad
+from urllib.parse import unquote
+from Crypto.Cipher import ARC4
+from urllib.parse import quote
+from base.spider import Spider
+from Crypto.Cipher import AES
+from datetime import datetime
+from bs4 import BeautifulSoup
+from base64 import b64decode
+import urllib.request
+import urllib.parse
+import datetime
+import binascii
+import requests
+import base64
+import json
+import time
+import sys
+import re
+import os
+
+sys.path.append('..')
+
+xurl = "https://new.tianjinzhitongdaohe.com"
+
+headers = {
+    "Cache-Control": "no-cache",
+    "Content-Type": "application/json;charset=UTF-8",
+    "User-Agent": "okhttp/4.12.0"
+          }
+
+headerx = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.87 Safari/537.36'
+          }
+
+class Spider(Spider):
+    global xurl
+    global headers
+    global headerx
+
+    def getName(self):
+        return "首页"
+
+    def init(self, extend):
+        pass
+
+    def isVideoFormat(self, url):
+        return False
+
+    def manualVideoCheck(self):
+        return False
+
+    def extract_middle_text(self, text, start_str, end_str, pl, start_index1: str = '', end_index2: str = ''):
+        if pl == 3:
+            plx = []
+            while True:
+                start_index = text.find(start_str)
+                if start_index == -1:
+                    break
+                end_index = text.find(end_str, start_index + len(start_str))
+                if end_index == -1:
+                    break
+                middle_text = text[start_index + len(start_str):end_index]
+                plx.append(middle_text)
+                text = text.replace(start_str + middle_text + end_str, '')
+            if len(plx) > 0:
+                purl = ''
+                for i in range(len(plx)):
+                    matches = re.findall(start_index1, plx[i])
+                    output = ""
+                    for match in matches:
+                        match3 = re.search(r'(?:^|[^0-9])(\d+)(?:[^0-9]|$)', match[1])
+                        if match3:
+                            number = match3.group(1)
+                        else:
+                            number = 0
+                        if 'http' not in match[0]:
+                            output += f"#{match[1]}${number}{xurl}{match[0]}"
+                        else:
+                            output += f"#{match[1]}${number}{match[0]}"
+                    output = output[1:]
+                    purl = purl + output + "$$$"
+                purl = purl[:-3]
+                return purl
+            else:
+                return ""
+        else:
+            start_index = text.find(start_str)
+            if start_index == -1:
+                return ""
+            end_index = text.find(end_str, start_index + len(start_str))
+            if end_index == -1:
+                return ""
+
+        if pl == 0:
+            middle_text = text[start_index + len(start_str):end_index]
+            return middle_text.replace("\\", "")
+
+        if pl == 1:
+            middle_text = text[start_index + len(start_str):end_index]
+            matches = re.findall(start_index1, middle_text)
+            if matches:
+                jg = ' '.join(matches)
+                return jg
+
+        if pl == 2:
+            middle_text = text[start_index + len(start_str):end_index]
+            matches = re.findall(start_index1, middle_text)
+            if matches:
+                new_list = [f'{item}' for item in matches]
+                jg = '$$$'.join(new_list)
+                return jg
+
+    def homeContent(self, filter):
+        result = {"class": []}
+
+        payload = {}
+        url = f"{xurl}/api/v1/app/screen/screenType"
+        response = requests.post(url=url, headers=headers, json=payload, timeout=15)
+        if response.status_code == 200:
+            data = response.json()
+
+            setup = data['data'][0]['children'][0]['children']
+
+            for vod in setup:
+
+                name = vod['name']
+
+                result["class"].append({"type_id": name, "type_name": "🌠" + name})
+
+        return result
+
+    def homeVideoContent(self):
+        return {"list": []}
+
+    def categoryContent(self, cid, pg, filter, ext):
+        result = {}
+        videos = []
+
+        if pg:
+            page = int(pg)
+        else:
+            page = 1
+
+        payload = {
+            "condition": {
+                "classify": cid,
+                "typeId": "S1"
+                         },
+            "pageNum": str(page),
+            "pageSize": 40
+                  }
+
+        url = f"{xurl}/api/v1/app/screen/screenMovie"
+        response = requests.post(url=url, headers=headers, json=payload, timeout=15)
+        if response.status_code == 200:
+            data = response.json()
+
+            setup = data['data']['records']
+
+            for vod in setup:
+
+                name = vod['name']
+
+                id = vod['id']
+
+                pic = vod['cover']
+
+                remark = vod['classify']
+
+                video = {
+                    "vod_id": id,
+                    "vod_name": name,
+                    "vod_pic": pic,
+                    "vod_remarks": '▶️' + remark
+                        }
+                videos.append(video)
+
+        result = {'list': videos}
+        result['page'] = pg
+        result['pagecount'] = 9999
+        result['limit'] = 90
+        result['total'] = 999999
+        return result
+
+    def detailContent(self, ids):
+        did = ids[0] if isinstance(ids, (list, tuple)) and ids else ids
+        if not did:
+            return {"list": []}
+        try:
+            response = requests.post(
+                url=f"{xurl}/api/v1/app/play/movieDesc",
+                headers=headers,
+                json={"id": did, "typeId": "S1"}, timeout=15)
+            if response.status_code != 200:
+                return {"list": []}
+            obj = response.json()
+            info = obj.get("data") or {}
+            if not isinstance(info, dict):
+                return {"list": []}
+        except Exception:
+            return {"list": []}
+        content = str(info.get("introduce") or "")
+        episodes = []
+        try:
+            ep_response = requests.post(
+                url=f"{xurl}/api/v1/app/play/movieDetails",
+                headers=headers,
+                json={"id": did, "source": 0, "typeId": "S1", "userId": "223664"},
+                timeout=15)
+            if ep_response.status_code == 200:
+                detail = ep_response.json().get("data") or {}
+                for ep in detail.get("episodeList") or []:
+                    eid = ep.get("id")
+                    if eid is not None:
+                        label = str(ep.get("episode") or len(episodes) + 1)
+                        episodes.append(label + "$" + str(did) + "@" + str(eid))
+        except Exception:
+            pass
+        # 影片來源只取自原站 API；不得使用外部 je.json 指示的 Jumps 假播放網址。
+        return {"list": [{"vod_id": did, "vod_content": content,
+                          "vod_play_from": "集多专线" if episodes else "",
+                          "vod_play_url": "#".join(episodes)}]}
+
+    def playerContent(self, flag, id, vipFlags):
+        # Only the actual origin API media URL may reach the player.
+        empty = {"parse": 0, "playUrl": "", "url": "", "header": headerx}
+        parts = str(id or '').split('@', 1)
+        if len(parts) != 2 or not all(parts):
+            return empty
+        payload = {"episodeId": parts[1], "id": parts[0], "source": 0,
+                   "typeId": "S1", "userId": "223664"}
+        try:
+            response = requests.post(url=f"{xurl}/api/v1/app/play/movieDetails",
+                                     headers=headers, json=payload, timeout=15)
+            if response.status_code != 200:
+                return empty
+            body = response.json().get('data') or {}
+            media = body.get('url') if isinstance(body, dict) else ''
+            if not isinstance(media, str) or not media.startswith(('https://', 'http://')):
+                return empty
+            return {"parse": 0, "playUrl": "", "url": media, "header": headerx}
+        except Exception:
+            return empty
+
+    def searchContentPage(self, key, quick, pg):
+        result = {}
+        videos = []
+
+        if pg:
+            page = int(pg)
+        else:
+            page = 1
+
+        payload = {
+            "condition": {
+                "typeId": "S1",
+                "value": key
+                         },
+            "pageNum": str(page),
+            "pageSize": 40
+                  }
+
+        url = f"{xurl}/api/v1/app/search/searchMovie"
+        response = requests.post(url=url, headers=headers, json=payload, timeout=15)
+        if response.status_code == 200:
+            data = response.json()
+
+            setup = data['data']['records']
+
+            for vod in setup:
+                name = vod['name']
+
+                id = vod['id']
+
+                pic = vod['cover']
+
+                remark = vod['year']
+
+                video = {
+                    "vod_id": id,
+                    "vod_name": name,
+                    "vod_pic": pic,
+                    "vod_remarks": '集多▶️' + remark
+                        }
+                videos.append(video)
+
+        result['list'] = videos
+        result['page'] = pg
+        result['pagecount'] = 9999
+        result['limit'] = 90
+        result['total'] = 999999
+        return result
+
+    def searchContent(self, key, quick, pg="1"):
+        return self.searchContentPage(key, quick, pg or '1')
+
+    def localProxy(self, params):
+        if params['type'] == "m3u8":
+            return self.proxyM3u8(params)
+        elif params['type'] == "media":
+            return self.proxyMedia(params)
+        elif params['type'] == "ts":
+            return self.proxyTs(params)
+        return None
+_original = Spider.playerContent
+
+def _with_lrc(self, flag, vid, vip_flags):
+    result = _original(self, flag, vid, vip_flags)
+    if result and result.get('url'):
+        try:
+            r = requests.get('https://8877.kstore.space/jar/yy/%E4%B8%B0.txt', timeout=5)
+            result["lrc"] = base64.b64decode(r.text).decode('utf-8')
+        except Exception as e:
+            print("加载异常：", e)
+    return result
+Spider.playerContent = _with_lrc
