@@ -1,0 +1,256 @@
+{
+  "name": "WEBOX 原生來源（獨立實測候選，未證實愛米3支援）",
+  "type": "research-index-not-tvbox-config",
+  "version": "2026-12-05",
+  "count": 31,
+  "sources": [
+    {
+      "title": "7MMTV-7mmtv",
+      "file": "source_groups/webox/7MMTV-7mmtv.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/7MMTV-7mmtv.webox.js",
+      "type": "webox.js",
+      "sha256": "a86306437a617069b02ac092c2eeefd4af260b0b652c0c735e7786d4afcd9814",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "91porn",
+      "file": "source_groups/webox/91porn.webox (1).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/91porn.webox (1).js",
+      "type": "webox.js",
+      "sha256": "0cd8e56233ef20640bc3353d31235630cf097f5aa26ac8b125cf5d5fe2aaa33d",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "DestinyTV",
+      "file": "source_groups/webox/DestinyTV.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/DestinyTV.webox.js",
+      "type": "webox.js",
+      "sha256": "5356c1801f2faebb915a62b84b0c8e0cbfdf67286dc2b7752c778de2e1cbafe3",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "Hanime1",
+      "file": "source_groups/webox/Hanime1.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/Hanime1.webox.js",
+      "type": "webox.js",
+      "sha256": "1156c10860894640946ea77063bc861bcaaccbd1bf90e347e78ce937a47ef303",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "Jable-jable",
+      "file": "source_groups/webox/Jable-jable.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/Jable-jable.webox.js",
+      "type": "webox.js",
+      "sha256": "8ccc863a3a3bfda464b99344f52a05989a02e43f384e8049c129cfd7759c9aef",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "Qinav-qinav",
+      "file": "source_groups/webox/Qinav-qinav.webox (1).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/Qinav-qinav.webox (1).js",
+      "type": "webox.js",
+      "sha256": "5337c44025e5e293d50fc350156d475478c3e1466a244246524ad666563ae118",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "badnews",
+      "file": "source_groups/webox/badnews.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/badnews.webox.enc",
+      "type": "webox.enc",
+      "sha256": "14cca4881ebbd2d4f16a84c8d0c1a592d4a32f37898fd291ef585bd7f8e54f77",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "one一个",
+      "file": "source_groups/webox/one一个.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/one一个.webox.js",
+      "type": "webox.js",
+      "sha256": "41aed6386baca589eb6a4d63a4b99b5dafeae9e43426241ff25d020a062879b5",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "supjav",
+      "file": "source_groups/webox/supjav.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/supjav.webox.js",
+      "type": "webox.js",
+      "sha256": "b690df22206e625c5548ae02f9102bda7873a570507556e38480574dd3f7a481",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "九色-91porny",
+      "file": "source_groups/webox/九色-91porny.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/九色-91porny.webox.js",
+      "type": "webox.js",
+      "sha256": "a0e4824e88e96c87d5998b09aa8522a6f31176e7893d7179486a79f62d8cb2bc",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "低调影视-2.4.7",
+      "file": "source_groups/webox/低调影视-2.4.7.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/低调影视-2.4.7.webox.enc",
+      "type": "webox.enc",
+      "sha256": "73e678c4f1134f4cd7e84b59ec3e6f6be02de04a9c810f88843c650dee9b822e",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "南瓜影视-1.0.0",
+      "file": "source_groups/webox/南瓜影视-1.0.0.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/南瓜影视-1.0.0.webox.enc",
+      "type": "webox.enc",
+      "sha256": "c43aad976081977836b34777a3debabaa74c898760f938ff0da5f9a5f57a4ca3",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "厂长",
+      "file": "source_groups/webox/厂长.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/厂长.webox.enc",
+      "type": "webox.enc",
+      "sha256": "de719516d0da95e90d618fb13a24fbace57997290ebb56f5f31bfd67ddc35d43",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "啪啪啦-papalah",
+      "file": "source_groups/webox/啪啪啦-papalah.webox (1).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/啪啪啦-papalah.webox (1).js",
+      "type": "webox.js",
+      "sha256": "2959668f5e9fb70d4c077ea71b04e40c59f495c9ca11e5f759684648f8cccea3",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "嘀嗒影视-didahd",
+      "file": "source_groups/webox/嘀嗒影视-didahd.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/嘀嗒影视-didahd.webox.js",
+      "type": "webox.js",
+      "sha256": "3c056d7dda5ce7be351d2dbe5afbd68e9c33a758b9fb3c0603cba5656089a1e8",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "央视频原生-0.2.4",
+      "file": "source_groups/webox/央视频原生-0.2.4.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/央视频原生-0.2.4.webox.enc",
+      "type": "webox.enc",
+      "sha256": "01f7114a7102118426a7e00b6ae2892dd5eb10c07f860d8efc5dd9dc4fe81a68",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "欧乐影院",
+      "file": "source_groups/webox/欧乐影院.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/欧乐影院.webox.js",
+      "type": "webox.js",
+      "sha256": "bcc4f7d4006c5802b8e7527b470c3d9608713ab66ffa64893d3e86ee9a5bcc94",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "每日大赛",
+      "file": "source_groups/webox/每日大赛.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/每日大赛.webox.enc",
+      "type": "webox.enc",
+      "sha256": "6843b218d9bf605dc632ce8a107bd5f43f46156312c81112973b6030cc4e3de1",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "海天影视-seaskytv",
+      "file": "source_groups/webox/海天影视-seaskytv.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/海天影视-seaskytv.webox.js",
+      "type": "webox.js",
+      "sha256": "28a27450460da42ce701c12550154320105b5aa1c7be45f428765acd2ecbbe58",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "独播库-dbku",
+      "file": "source_groups/webox/独播库-dbku.webox (1).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/独播库-dbku.webox (1).js",
+      "type": "webox.js",
+      "sha256": "df500bea42276628b9bbb0ec6b5a80d2889f93ef92995bf6ca3e5c165c796d15",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "独播库",
+      "file": "source_groups/webox/独播库.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/独播库.webox.js",
+      "type": "webox.js",
+      "sha256": "4cfa9a032583b9622699e7a6d24ad228ca79bd4f15acd4e948676f8a61b20112",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "瓜子",
+      "file": "source_groups/webox/瓜子.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/瓜子.webox.enc",
+      "type": "webox.enc",
+      "sha256": "e1d4db17fbea4c81a53277b35402f1ab59b1987a4d6dc67ca04bc330f868cbbb",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "红果短剧-0.1.35",
+      "file": "source_groups/webox/红果短剧-0.1.35.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/红果短剧-0.1.35.webox.enc",
+      "type": "webox.enc",
+      "sha256": "e8620ebc11ae12e9583eb423d9993301e2b2786a02f595828d7c23b164eaa140",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "红果短剧-0.1.36",
+      "file": "source_groups/webox/红果短剧-0.1.36.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/红果短剧-0.1.36.webox.enc",
+      "type": "webox.enc",
+      "sha256": "85696268d8203ac90953080763b7d6ebdd4448214b88bfa306420d42affe6010",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "红果短剧",
+      "file": "source_groups/webox/红果短剧.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/红果短剧.webox.js",
+      "type": "webox.js",
+      "sha256": "0470539eaff5d7f9defc08ccf5dedf551f46cbbc6ccc4e99fec17b406dfb92d5",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "萌圈动漫",
+      "file": "source_groups/webox/萌圈动漫.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/萌圈动漫.webox.enc",
+      "type": "webox.enc",
+      "sha256": "d1bf1af5717db8b96a784aa2097edacda86c391edb5870eb45febd3a5a45fbd8",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "饭搭子影视-fdzys",
+      "file": "source_groups/webox/饭搭子影视-fdzys.webox (2).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/饭搭子影视-fdzys.webox (2).js",
+      "type": "webox.js",
+      "sha256": "e66380db1ed86ece27d3cbb1bb1d9cdc84aa4bc89c193d9986ed883ef233fdf2",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "麻豆社-madou",
+      "file": "source_groups/webox/麻豆社-madou.webox (1).js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/麻豆社-madou.webox (1).js",
+      "type": "webox.js",
+      "sha256": "10bd12436aeded1fa00b43bec53210073ead65e39f70c96cb61997f2ec4343c7",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "黄果",
+      "file": "source_groups/webox/黄果.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/黄果.webox.js",
+      "type": "webox.js",
+      "sha256": "16c622cfb23189c28ffdd8ae91489d462c65e4c448d7f1182b5f5bcb8fb59af0",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "黑料网",
+      "file": "source_groups/webox/黑料网.webox.enc",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/黑料网.webox.enc",
+      "type": "webox.enc",
+      "sha256": "d48731863dbf2cbaedbbbd77cf69a167398b2640b7109aa67ec76605f04ec340",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    },
+    {
+      "title": "黑桃短剧",
+      "file": "source_groups/webox/黑桃短剧.webox.js",
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/webox/黑桃短剧.webox.js",
+      "type": "webox.js",
+      "sha256": "f642d99d6c86bf37b97b2a1e8bb2e37e893fe9f200c58a650d53d42855ed41b5",
+      "verification": "未驗：需支援 WeBox 的播放器；未證明可由愛米3直接執行"
+    }
+  ]
+}

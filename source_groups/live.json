@@ -1,0 +1,40 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "CLUN 直播（正式清單）",
+      "type": 0,
+      "url": "https://clun.top/lib/iptv.m3u"
+    },
+    {
+      "name": "CLUN 直播（測試清單）",
+      "type": 0,
+      "url": "https://clun.top/lib/iptv_test.m3u"
+    },
+    {
+      "name": "Smart 直播（外部候選）",
+      "type": 0,
+      "url": "http://xsmt.ccwu.cc/xsmt/smt.php"
+    },
+    {
+      "name": "華視界 直播（外部候選）",
+      "type": 0,
+      "url": "http://110.40.170.5:8890/tg/live/6838.txt"
+    },
+    {
+      "name": "灣灣直播（上傳M3U後測）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/wanwan.m3u"
+    },
+    {
+      "name": "49直播源（上傳M3U後測）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/live49.m3u"
+    },
+    {
+      "name": "4GTV1080（上傳M3U後測）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/4gtv1080.m3u"
+    }
+  ]
+}

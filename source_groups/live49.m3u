@@ -1,0 +1,87 @@
+#EXTM3U
+#EXTINF:-1 group-title="49直播源",功夫台
+http://49.232.143.177:80/pyxg/export.php?id=17&key=cc89
+#EXTINF:-1 group-title="49直播源",天映經典
+http://49.232.143.177:80/pyxg/export.php?id=18&key=cc89
+#EXTINF:-1 group-title="49直播源",美亚电影台
+http://49.232.143.177:80/pyxg/export.php?id=19&key=cc89
+#EXTINF:-1 group-title="49直播源",POPC
+http://49.232.143.177:80/pyxg/export.php?id=20&key=cc89
+#EXTINF:-1 group-title="49直播源",中國電影
+http://49.232.143.177:80/pyxg/export.php?id=21&key=cc89
+#EXTINF:-1 group-title="49直播源",中視
+http://49.232.143.177:80/pyxg/export.php?id=22&key=cc89
+#EXTINF:-1 group-title="49直播源",華視
+http://49.232.143.177:80/pyxg/export.php?id=23&key=cc89
+#EXTINF:-1 group-title="49直播源",民視
+http://49.232.143.177:80/pyxg/export.php?id=24&key=cc89
+#EXTINF:-1 group-title="49直播源",民視台灣
+http://49.232.143.177:80/pyxg/export.php?id=25&key=cc89
+#EXTINF:-1 group-title="49直播源",民視第一
+http://49.232.143.177:80/pyxg/export.php?id=26&key=cc89
+#EXTINF:-1 group-title="49直播源",台視
+http://49.232.143.177:80/pyxg/export.php?id=27&key=cc89
+#EXTINF:-1 group-title="49直播源",台視綜合
+http://49.232.143.177:80/pyxg/export.php?id=28&key=cc89
+#EXTINF:-1 group-title="49直播源",公視
+http://49.232.143.177:80/pyxg/export.php?id=29&key=cc89
+#EXTINF:-1 group-title="49直播源",中天綜合
+http://49.232.143.177:80/pyxg/export.php?id=30&key=cc89
+#EXTINF:-1 group-title="49直播源",八大綜合
+http://49.232.143.177:80/pyxg/export.php?id=31&key=cc89
+#EXTINF:-1 group-title="49直播源",八大第一
+http://49.232.143.177:80/pyxg/export.php?id=32&key=cc89
+#EXTINF:-1 group-title="49直播源",東森綜合
+http://49.232.143.177:80/pyxg/export.php?id=33&key=cc89
+#EXTINF:-1 group-title="49直播源",东森電影
+http://49.232.143.177:80/pyxg/export.php?id=34&key=cc89
+#EXTINF:-1 group-title="49直播源",緯來電影
+http://49.232.143.177:80/pyxg/export.php?id=35&key=cc89
+#EXTINF:-1 group-title="49直播源",三立都會
+http://49.232.143.177:80/pyxg/export.php?id=36&key=cc89
+#EXTINF:-1 group-title="49直播源",三立台灣
+http://49.232.143.177:80/pyxg/export.php?id=37&key=cc89
+#EXTINF:-1 group-title="49直播源",龍華偶像
+http://49.232.143.177:80/pyxg/export.php?id=38&key=cc89
+#EXTINF:-1 group-title="49直播源",龍華電影
+http://49.232.143.177:80/pyxg/export.php?id=39&key=cc89
+#EXTINF:-1 group-title="49直播源",龍華經典
+http://49.232.143.177:80/pyxg/export.php?id=40&key=cc89
+#EXTINF:-1 group-title="49直播源",龍翔時代
+http://49.232.143.177:80/pyxg/export.php?id=41&key=cc89
+#EXTINF:-1 group-title="49直播源",好萊塢電影
+http://49.232.143.177:80/pyxg/export.php?id=42&key=cc89
+#EXTINF:-1 group-title="49直播源",TvbS
+http://49.232.143.177:80/pyxg/export.php?id=43&key=cc89
+#EXTINF:-1 group-title="49直播源",中天新聞
+http://49.232.143.177:80/pyxg/export.php?id=44&key=cc89
+#EXTINF:-1 group-title="49直播源",東森新聞
+http://49.232.143.177:80/pyxg/export.php?id=45&key=cc89
+#EXTINF:-1 group-title="49直播源",環宇新聞
+http://49.232.143.177:80/pyxg/export.php?id=46&key=cc89
+#EXTINF:-1 group-title="49直播源",華視新聞
+http://49.232.143.177:80/pyxg/export.php?id=47&key=cc89
+#EXTINF:-1 group-title="49直播源",中視新聞
+http://49.232.143.177:80/pyxg/export.php?id=48&key=cc89
+#EXTINF:-1 group-title="49直播源",台視新聞
+http://49.232.143.177:80/pyxg/export.php?id=49&key=cc89
+#EXTINF:-1 group-title="49直播源",民視新聞
+http://49.232.143.177:80/pyxg/export.php?id=50&key=cc89
+#EXTINF:-1 group-title="49直播源",TVBS 新聞
+http://49.232.143.177:80/pyxg/export.php?id=51&key=cc89
+#EXTINF:-1 group-title="49直播源",三立新聞
+http://49.232.143.177:80/pyxg/export.php?id=52&key=cc89
+#EXTINF:-1 group-title="49直播源",年代新聞
+http://49.232.143.177:80/pyxg/export.php?id=53&key=cc89
+#EXTINF:-1 group-title="49直播源",壹新聞
+http://49.232.143.177:80/pyxg/export.php?id=54&key=cc89
+#EXTINF:-1 group-title="49直播源",非凡新聞
+http://49.232.143.177:80/pyxg/export.php?id=55&key=cc89
+#EXTINF:-1 group-title="49直播源",鏡新聞
+http://49.232.143.177:80/pyxg/export.php?id=56&key=cc89
+#EXTINF:-1 group-title="49直播源",環宇台灣
+http://49.232.143.177:80/pyxg/export.php?id=57&key=cc89
+#EXTINF:-1 group-title="49直播源",緯來體育
+http://49.232.143.177:80/pyxg/export.php?id=58&key=cc89
+#EXTINF:-1 group-title="49直播源",NBATV
+http://49.232.143.177:80/pyxg/export.php?id=59&key=cc89
