@@ -1,10 +1,6 @@
 {
   "urls": [
     {
-      "name": "直播 LIVE（四條清單分開）",
-      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/source_groups/live.json"
-    },
-    {
       "name": "CLUN 自用",
       "url": "https://clun.top/box.json"
     },
@@ -21,34 +17,6 @@
       "url": "https://clun.top/jsm.json"
     },
     {
-      "name": "CY 接口（403待驗）",
-      "url": "https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
-    },
-    {
-      "name": "海豚魚殼｜常規（待驗）",
-      "url": "http://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/Web鱼壳海豚常规23"
-    },
-    {
-      "name": "海豚魚殼｜18+（待驗）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/Web鱼壳海豚18ph"
-    },
-    {
-      "name": "海豚 OK｜常規（待驗）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/ok海豚常规22"
-    },
-    {
-      "name": "海豚 OK｜18+（待驗）",
-      "url": "http://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/ok海豚18pk"
-    },
-    {
-      "name": "海豚 OK｜PY（待驗）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/ok海豚py668"
-    },
-    {
-      "name": "海豚魚殼｜PY（待驗）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/Web鱼壳海豚py886"
-    },
-    {
       "name": "瀟灑接口｜CNB（未驗）",
       "url": "https://cnb.cool/fish2035/xs/-/git/raw/main/api.json"
     },
@@ -63,10 +31,6 @@
     {
       "name": "牛二接口｜專用 JAR（可讀配置，未驗播放）",
       "url": "https://9280.kstore.vip/newwex.json"
-    },
-    {
-      "name": "WEI（原正式設定，不更動）",
-      "url": "https://raw.githubusercontent.com/jiawei730928-ui/mytv/main/api.json"
     }
   ]
 }
